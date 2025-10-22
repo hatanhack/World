@@ -1,0 +1,2 @@
+# World
+تثبيت الاداة   😈 `pkg install ruby -y`  😈 `gem install lolcat`  # 👆Two Command Install then Run This Tool👇  😈 `apt update`  😈 `apt upgrade`  😈 `apt install git`  😈 `pkg install python`  😈 `pkg install python2 -y`  😈 `pip2 install requests`  😈 `pip2 install mechanize`  😈 `git clone https://github.com/lovehacker404/World`  😈 `cd World` تشغيل الاداة  👾 `python2 Cloning.py`  قناتي علـّۓ. التليجرام  TErmux حسابي @hatan_alhatan الجروب @alhatan ,    الموقع http://hatan-alhatan.roo7.biz https://t.me/termuxalhatan تحياتي لكم صدام الشرعبي
